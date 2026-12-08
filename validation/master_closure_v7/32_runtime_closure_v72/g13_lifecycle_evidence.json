@@ -1,0 +1,14 @@
+{
+  "states": [
+    {
+      "stage": "after_analysis",
+      "case_uuid": "318a3732-5d85-4bcc-965d-5e3823f6f6f4",
+      "status": "awaiting_review"
+    },
+    {
+      "stage": "after_review",
+      "case_uuid": "318a3732-5d85-4bcc-965d-5e3823f6f6f4",
+      "status": "unknown"
+    }
+  ]
+}

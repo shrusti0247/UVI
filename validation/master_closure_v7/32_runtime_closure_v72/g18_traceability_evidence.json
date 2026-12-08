@@ -1,0 +1,7 @@
+{
+  "patientId": "89e7d8e3-7ea2-4928-abea-58a6f62b2f9d",
+  "consultId": "318a3732-5d85-4bcc-965d-5e3823f6f6f4",
+  "imageId": "fd4128ad-5d5c-4111-ab1d-2d325557d73f",
+  "caseUuid": "318a3732-5d85-4bcc-965d-5e3823f6f6f4",
+  "modelVersion": "retinaguard-resnet18-384-mvp"
+}

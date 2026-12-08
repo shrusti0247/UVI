@@ -1,0 +1,20 @@
+git status --short:
+(clean)
+
+git rev-parse HEAD:
+c63da123077c22612cdbfffe4f075da8f7b6cc12
+
+git branch --show-current:
+main
+
+git log -10 --oneline:
+c63da12 security: scrub exposed PAT from validation docs
+2c64f55 audit: add T-800 v7.1 independent forensic reconciliation
+5cba10a audit: add T-800 v7.2 runtime verification evidence for API
+848ebf9 fix: T-800 v4.0 Final Defect Remediation and Closure
+eb5d9e8 chore: V3 Master Remediation Closure
+e0571fa chore: merge main, resolve conflicts, and include recent fixes
+c3edfa9 feat: integrate new sidebar design, update Technician Dashboard layout, update admin nav visibility
+642ff98 Use black background logo specifically for footer
+53c6b8d Remove old jpg logo
+3376fc4 Fix transparent logo to include missing I letter
